@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bimestre 2</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">DPW-207</div>
+  <div class="hamburguesa" onclick="toggleMenu()">☰</div>
+  <nav id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="bimestre1.html">B1</a>
+    <a href="bimestre2.html">B2</a>
+    <a href="bimestre3.html">B3</a>
+    <a href="bimestre4.html">B4</a>
+  </nav>
+</header>
+
+<section class="hero">
+<h2>Manipulación del DOM</h2>
+
+<button onclick="colorFondo()">Cambiar Fondo</button>
+<br><br>
+
+<button onclick="mostrarTexto()">Mostrar Texto</button>
+<p id="texto" style="display:none">Este humilde texto estaba oculto pero ya lo puedes ver porque lo liberasteeee</p>
+<br>
+
+<button onclick="contarClicks()">Contar Click</button>
+<p id="contador">0</p>
+<br>
+
+<img id="imagen" src="img/perfil.jpg" width="120">
+<br>
+<button onclick="cambiarImagen()">Cambiar Imagen</button>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

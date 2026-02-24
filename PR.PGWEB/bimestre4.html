@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bimestre 4</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">DPW-207</div>
+  <div class="hamburguesa" onclick="toggleMenu()">☰</div>
+  <nav id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="bimestre1.html">B1</a>
+    <a href="bimestre2.html">B2</a>
+    <a href="bimestre3.html">B3</a>
+    <a href="bimestre4.html">B4</a>
+  </nav>
+</header>
+
+<section class="hero">
+<h2>Lógica y Eventos</h2>
+
+<button onclick="numeroAleatorio()">Generar Número Aleatorio</button>
+<p id="random"></p>
+<br>
+
+<input id="intento" type="number" placeholder="Adivina 1-10">
+<button onclick="adivinarNumero()">Adivinar</button>
+<p id="mensaje"></p>
+<br>
+
+<button onclick="iniciarTimer()">Iniciar Timer</button>
+<p id="timer">0</p>
+<br>
+
+<input id="item" placeholder="Nuevo elemento">
+<button onclick="agregarLista()">Agregar</button>
+<ul id="lista"></ul>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
